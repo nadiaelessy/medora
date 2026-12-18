@@ -1,0 +1,19 @@
+# Secrets: never upload these
+.env
+**/.env
+.env.*
+!**/.env.example
+!env.production.example
+
+# Dependencies (reinstalled with composer / npm)
+**/vendor/
+**/node_modules/
+
+# Local logs, backups and old update folders
+setup-log.txt
+*.log
+*.bak
+_update/
+_update2/
+**/.phpunit.result.cache
+Thumbs.db

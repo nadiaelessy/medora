@@ -1,0 +1,42 @@
+
+   INFO  Nothing to migrate.  
+
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                                                            0.03s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                                                                1.43s  
+
+   PASS  Tests\Feature\MedoraExtraTest
+  ✓ ping is public                                                                                               0.79s  
+  ✓ reports export to csv xlsx and printable html                                                                0.35s  
+  ✓ report types expiry low stock and donations by donor                                                         0.51s  
+  ✓ inventory export xlsx and default csv                                                                        0.20s  
+  ✓ receive supplies adds stock and validates                                                                    0.28s  
+  ✓ search by department name and fefo warning fields                                                            0.22s  
+  ✓ audit log is for administrators only and exports                                                             0.23s  
+  ✓ movement log filters and export                                                                              0.43s  
+  ✓ platform admin creates edits and suspends hospitals                                                          0.39s  
+  ✓ hospital admin manages staff departments and permissions                                                     0.36s  
+  ✓ exchange respond flow and notifications                                                                      0.42s  
+  ✓ import items from csv and skip duplicates                                                                    0.20s  
+  ✓ dashboard and emergency list and barcode lookup                                                              0.20s  
+
+   PASS  Tests\Feature\MedoraTest
+  ✓ login routes by email domain and generic error                                                               0.24s  
+  ✓ repeated failures lock the account                                                                           0.46s  
+  ✓ roles see only permitted functions                                                                           0.17s  
+  ✓ hospital a cannot read hospital b                                                                            0.18s  
+  ✓ dispense uses earliest expiry first                                                                          0.16s  
+  ✓ stock never negative                                                                                         0.18s  
+  ✓ sync is idempotent and flags conflicts                                                                       0.31s  
+  ✓ donation confirm creates batches and skips expired                                                           0.52s  
+  ✓ duplicate barcode rejected within hospital only                                                              0.19s  
+  ✓ exchange request notifies other hospital                                                                     0.21s  
+  ✓ expired subscription blocks login with clear message                                                         0.32s  
+  ✓ session is cut when subscription ends mid use                                                                0.45s  
+
+  Tests:    27 passed (132 assertions)
+  Duration: 10.29s
+
